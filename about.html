@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About FitMe</title>
+    <style>
+      :root {
+        --bg: #fffdf8;
+        --surface: #ffffff;
+        --surface-soft: #f4fbf6;
+        --text: #1f2937;
+        --muted: #5b6472;
+        --primary: #00a85a;
+        --primary-deep: #0f5c34;
+        --accent: #c45a11;
+        --border: #d6e6db;
+        --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(0, 168, 90, 0.08), transparent 26%),
+          radial-gradient(circle at top right, rgba(196, 90, 17, 0.08), transparent 24%),
+          var(--bg);
+      }
+
+      .page {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 20px 56px;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, rgba(15, 92, 52, 0.96), rgba(0, 168, 90, 0.92));
+        color: #fff;
+        border-radius: 28px;
+        padding: 28px 28px 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+      }
+
+      .brand-badge {
+        width: 38px;
+        height: 38px;
+        border-radius: 14px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      h1 {
+        margin: 20px 0 10px;
+        font-size: clamp(30px, 5vw, 42px);
+        line-height: 1.05;
+      }
+
+      .hero p {
+        margin: 0;
+        max-width: 700px;
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 20px;
+        margin-top: 22px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .card.soft {
+        background: linear-gradient(180deg, #ffffff 0%, #f7fcf8 100%);
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 20px;
+        color: var(--primary-deep);
+      }
+
+      p {
+        margin: 0 0 14px;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+
+      li {
+        margin: 0 0 10px;
+        line-height: 1.6;
+      }
+
+      .stack {
+        display: grid;
+        gap: 20px;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: #f4fbf6;
+        color: var(--primary-deep);
+        border: 1px solid #cfe7d8;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .contact {
+        background: linear-gradient(135deg, #fffaf2 0%, #fff3e3 100%);
+        border-color: #f0d9c5;
+      }
+
+      .contact-row {
+        display: grid;
+        gap: 10px;
+      }
+
+      .contact-item {
+        padding: 12px 14px;
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.78);
+        border: 1px solid rgba(196, 90, 17, 0.14);
+      }
+
+      .label {
+        display: block;
+        font-size: 12px;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        margin-bottom: 4px;
+        font-weight: 700;
+      }
+
+      .value {
+        font-size: 17px;
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      .footer-band {
+        margin-top: 22px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #0f5c34 0%, #187a43 55%, #c45a11 100%);
+        color: #f8fafc;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        box-shadow: 0 8px 18px rgba(15, 92, 52, 0.18);
+      }
+
+      .footer-brand {
+        font-weight: 700;
+        letter-spacing: 0.3px;
+      }
+
+      @media (max-width: 760px) {
+        .page {
+          padding: 20px 14px 36px;
+        }
+
+        .hero,
+        .card {
+          border-radius: 22px;
+          padding: 20px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-band {
+          border-radius: 22px;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="brand">
+          <span class="brand-badge">F</span>
+          <span>FitMe</span>
+        </div>
+        <h1>About FitMe</h1>
+        <p>FitMe là ứng dụng hỗ trợ vận hành cơ sở tập luyện và theo dõi hội viên trong cùng một hệ thống.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card soft">
+          <h2>Nhóm người dùng</h2>
+          <ul>
+            <li><strong>Khách:</strong> xem thông tin cơ bản, đăng nhập và dùng tính năng kiểm tra nhanh.</li>
+            <li><strong>Hội viên:</strong> theo dõi chỉ số cơ thể, gói tập, lịch tập và thông báo liên quan đến quá trình tập luyện.</li>
+            <li><strong>Nhà điều hành:</strong> quản lý hội viên, gói tập, bán hàng, lịch tập, quick-scan và các tác vụ vận hành hằng ngày.</li>
+          </ul>
+        </article>
+
+        <aside class="card contact">
+          <h2>Thông tin liên hệ</h2>
+          <div class="contact-row">
+            <div class="contact-item">
+              <span class="label">Name</span>
+              <span class="value">Lê Hùng</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Phone</span>
+              <span class="value">0936.441.000</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Zalo</span>
+              <span class="value">0987755325</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="stack">
+        <article class="card">
+          <h2>Nhóm chức năng chính</h2>
+          <ul>
+            <li>Đăng nhập và điều hướng theo vai trò tài khoản.</li>
+            <li>Theo dõi sức khỏe và chỉ số cơ thể.</li>
+            <li>Quản lý hội viên, gói tập và lịch tập.</li>
+            <li>Quick scan để tạo phiếu đo/quét nhanh dạng PDF.</li>
+            <li>Thông báo nội bộ liên quan đến lịch tập, gói tập và hoạt động vận hành.</li>
+          </ul>
+        </article>
+
+        <article class="card soft">
+          <h2>Tóm tắt phạm vi ứng dụng</h2>
+          <p>FitMe được thiết kế cho mô hình vận hành fitness club đa vai trò, nơi nhà điều hành và hội viên cùng dùng một hệ thống nhưng nhìn thấy các màn hình và quyền truy cập khác nhau.</p>
+          <div class="pill-row">
+            <span class="pill">Role-based access</span>
+            <span class="pill">Health tracking</span>
+            <span class="pill">Membership operations</span>
+            <span class="pill">Quick-scan PDF</span>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer-band">
+        <div>Hotline: 0936.441.000</div>
+        <div>Zalo: 0987755325</div>
+        <div class="footer-brand">FitMe About Page</div>
+      </footer>
+    </main>
+  </body>
+</html>
