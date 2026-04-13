@@ -151,11 +151,6 @@
         font-weight: 700;
       }
 
-      .note {
-        border-left: 4px solid var(--accent);
-        padding-left: 14px;
-      }
-
       .footer-band {
         margin-top: 22px;
         padding: 10px 14px;
@@ -204,17 +199,18 @@
           <span>FitMe</span>
         </div>
         <h1>Privacy Policy</h1>
-        <p>FitMe tôn trọng quyền riêng tư của người dùng và chỉ thu thập dữ liệu cần thiết để cung cấp chức năng của ứng dụng.</p>
+        <p>FitMe tôn trọng quyền riêng tư của người dùng và chỉ xử lý dữ liệu cần thiết để cung cấp các chức năng hiện có của ứng dụng.</p>
       </section>
 
       <section class="content">
         <article class="section soft">
           <h2>1. Dữ liệu có thể được sử dụng trong ứng dụng</h2>
           <ul>
-            <li>Thông tin tài khoản: họ tên, số điện thoại, vai trò tài khoản.</li>
-            <li>Dữ liệu vận hành: gói tập, lịch tập, điểm danh, giao dịch nội bộ, thông báo.</li>
-            <li>Dữ liệu sức khỏe cơ bản do người dùng hoặc nhà điều hành nhập: chiều cao, cân nặng, BMI, mỡ cơ thể, khối cơ, nước cơ thể, mỡ nội tạng, tuổi cơ thể.</li>
-            <li>Dữ liệu thiết bị cần thiết cho thông báo: quyền thông báo và push token thiết bị.</li>
+            <li>Thông tin tài khoản và hồ sơ: họ tên, email, số điện thoại nếu được cung cấp, vai trò tài khoản và một số thông tin liên hệ cơ bản.</li>
+            <li>Dữ liệu vận hành: gói tập, lịch tập, điểm danh, giao dịch nội bộ, thông báo và các ghi chú cần thiết cho việc chăm sóc hội viên.</li>
+            <li>Dữ liệu chỉ số cơ thể do người dùng hoặc nhà điều hành nhập tay: chiều cao, cân nặng, BMI, BMR, mỡ cơ thể, khối cơ, nước cơ thể, mỡ nội tạng, tuổi cơ thể và các chỉ số liên quan.</li>
+            <li>Dữ liệu phục vụ tạo phiếu tham khảo: thông tin người được nhập chỉ số, nội dung hiển thị trên phiếu PDF và dữ liệu người dùng chủ động chọn để xuất hoặc chia sẻ.</li>
+            <li>Dữ liệu thiết bị cần thiết cho thông báo: trạng thái quyền thông báo, push token thiết bị và thông tin đồng bộ thông báo liên quan.</li>
           </ul>
         </article>
 
@@ -222,38 +218,44 @@
           <h2>2. Mục đích sử dụng dữ liệu</h2>
           <ul>
             <li>Xác thực người dùng và điều hướng đúng vai trò.</li>
-            <li>Hiển thị tiến trình tập luyện và dữ liệu sức khỏe liên quan.</li>
-            <li>Hỗ trợ quản lý hội viên, gói tập, lịch tập và vận hành nội bộ.</li>
-            <li>Gửi thông báo liên quan đến hoạt động trong ứng dụng.</li>
-            <li>Tạo phiếu đo/quét nhanh và nội dung tư vấn cơ bản cho người dùng.</li>
+            <li>Hiển thị tiến trình tập luyện, hồ sơ hội viên và dữ liệu chỉ số cơ thể liên quan.</li>
+            <li>Hỗ trợ quản lý hội viên, gói tập, lịch tập, bán hàng và các tác vụ vận hành nội bộ.</li>
+            <li>Đối chiếu chỉ số tham khảo, hiển thị xu hướng theo thời gian và hỗ trợ tạo phiếu tổng hợp chỉ số khi người dùng yêu cầu.</li>
+            <li>Gửi thông báo về lịch tập, cập nhật vận hành và các hoạt động liên quan trong ứng dụng khi người dùng chọn bật thông báo.</li>
+            <li>Hỗ trợ xử lý yêu cầu liên quan đến tài khoản, bảo mật, quyền riêng tư và xóa tài khoản trong ứng dụng.</li>
           </ul>
         </article>
 
         <article class="section soft">
           <h2>3. Chia sẻ dữ liệu</h2>
           <p>FitMe không bán dữ liệu người dùng cho bên thứ ba.</p>
-          <p>Dữ liệu chỉ được xử lý bởi các dịch vụ kỹ thuật cần thiết để vận hành ứng dụng, lưu trữ dữ liệu và gửi thông báo.</p>
+          <p>Dữ liệu chỉ được xử lý bởi các dịch vụ kỹ thuật cần thiết để vận hành ứng dụng, lưu trữ dữ liệu, xác thực người dùng và gửi thông báo.</p>
+          <p>Dữ liệu trong ứng dụng được giới hạn truy cập theo vai trò, để hội viên và nhà điều hành chỉ nhìn thấy thông tin phù hợp với quyền của mình.</p>
         </article>
 
         <article class="section">
           <h2>4. Lưu trữ và bảo vệ dữ liệu</h2>
           <p>FitMe áp dụng kiểm soát truy cập theo vai trò và chỉ cho phép người dùng xem hoặc thao tác với dữ liệu phù hợp với quyền của mình.</p>
+          <p>Phiếu PDF chỉ được tạo khi người dùng chủ động chọn xuất hoặc chia sẻ. Nếu chỉ xem trước rồi rời khỏi màn hình, ứng dụng sẽ không tạo file PDF lưu sẵn.</p>
+          <p>Quyền nhận thông báo cũng chỉ được yêu cầu khi người dùng chủ động bật tính năng thông báo trên thiết bị.</p>
         </article>
 
         <article class="section soft">
           <h2>5. Quyền của người dùng</h2>
+          <p>Người dùng có thể cập nhật các thông tin liên hệ cơ bản trong ứng dụng khi được phân quyền phù hợp.</p>
           <p>Người dùng có thể liên hệ để yêu cầu hỗ trợ liên quan đến dữ liệu cá nhân, nội dung tài khoản hoặc các vấn đề vận hành liên quan.</p>
+          <p>Người dùng cũng có thể tự xóa tài khoản đăng nhập ngay trong ứng dụng. Sau khi xóa, tài khoản sẽ bị đăng xuất khỏi thiết bị hiện tại và chỉ có thể dùng lại khi được cấp hoặc liên kết lại tài khoản mới.</p>
         </article>
 
         <article class="section">
           <h2>6. Liên hệ</h2>
           <div class="contact-grid">
             <div class="contact-item">
-              <span class="label">Name</span>
+              <span class="label">Người liên hệ</span>
               <span class="value">Lê Hùng</span>
             </div>
             <div class="contact-item">
-              <span class="label">Phone</span>
+              <span class="label">Hotline</span>
               <span class="value">0936.441.000</span>
             </div>
             <div class="contact-item">
@@ -263,10 +265,6 @@
           </div>
         </article>
 
-        <article class="section soft">
-          <h2>7. Ghi chú dùng cho App Store Connect</h2>
-          <p class="note">Nếu cần dùng cho trường Privacy Policy URL trên App Store Connect, hãy publish nguyên văn trang này lên một URL public trước khi submit review chính thức.</p>
-        </article>
       </section>
 
       <footer class="footer-band">
